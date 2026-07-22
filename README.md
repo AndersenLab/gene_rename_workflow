@@ -21,8 +21,6 @@ The main principle is to use the most specific orthology evidence available whil
 
 This workflow is similar, but much simpler, as it only transfers annotations from N2 to NIC58 (CGC3) - leading to fewer possible orthogroup patterns (1:1, 1:N, N:N)
 
-
-
 # Input annotations and orthology data
 
 The workflow uses longest-isoform GFF annotations for N2, AF16, QX1410, and CGC2, together with the original full CGC2 annotation so that final names can later be propagated from the representative transcript to all isoforms.
@@ -166,7 +164,7 @@ Each final assignment records:
 - `pattern`: orthogroup copy-number pattern;
 - `mapped_transcript`: reference transcript supporting the assignment;
 - `propagate_source`: CGC2/3 transcript(s) whose directly mapped name was used as the source for propagation, where available;
-- `ident_CGC2`: protein percent identity of the relevant CGC2/3-to-reference match, where available.
+- `match_identity`: protein percent identity of the relevant CGC2/3-to-reference match, where available.
 
 # Naming single-copy genes
 
@@ -542,7 +540,7 @@ These fields make the renaming process auditable and allow direct mappings to be
 |---|---|
 | `direct_1to1` | Direct name transfer from a single-copy ortholog |
 | `propagate_1N` | Single N2 name propagated across a CGC3 expansion |
-| `direct_map_NN` | Direct N2-to-CGC2 mapping in a stable multi-copy family |
+| `direct_map_NN` | Direct N2-to-CGC3 mapping in a stable multi-copy family |
 | `rbbh_append` | Residual informative RBBH added after structured naming |
 
 # Important assumptions and limitations
