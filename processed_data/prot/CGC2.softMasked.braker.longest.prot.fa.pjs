@@ -1,0 +1,24 @@
+{
+  "version": "1.2",
+  "dbname": "CGC2.softMasked.braker.longest.prot.fa",
+  "dbtype": "Protein",
+  "db-version": 5,
+  "description": "../prot/CGC2.softMasked.braker.longest.prot.fa",
+  "number-of-letters": 8398416,
+  "number-of-sequences": 21134,
+  "last-updated": "2026-07-16T15:58:00",
+  "number-of-volumes": 1,
+  "bytes-total": 11449109,
+  "bytes-to-cache": 8588783,
+  "files": [
+    "CGC2.softMasked.braker.longest.prot.fa.pdb",
+    "CGC2.softMasked.braker.longest.prot.fa.phr",
+    "CGC2.softMasked.braker.longest.prot.fa.pin",
+    "CGC2.softMasked.braker.longest.prot.fa.pog",
+    "CGC2.softMasked.braker.longest.prot.fa.pos",
+    "CGC2.softMasked.braker.longest.prot.fa.pot",
+    "CGC2.softMasked.braker.longest.prot.fa.psq",
+    "CGC2.softMasked.braker.longest.prot.fa.ptf",
+    "CGC2.softMasked.braker.longest.prot.fa.pto"
+  ]
+}

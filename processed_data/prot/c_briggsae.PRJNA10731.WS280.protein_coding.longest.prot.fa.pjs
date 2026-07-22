@@ -1,0 +1,24 @@
+{
+  "version": "1.2",
+  "dbname": "c_briggsae.PRJNA10731.WS280.protein_coding.longest.prot.fa",
+  "dbtype": "Protein",
+  "db-version": 5,
+  "description": "../prot/c_briggsae.PRJNA10731.WS280.protein_coding.longest.prot.fa",
+  "number-of-letters": 8336347,
+  "number-of-sequences": 20821,
+  "last-updated": "2026-07-16T15:59:00",
+  "number-of-volumes": 1,
+  "bytes-total": 12424293,
+  "bytes-to-cache": 8523937,
+  "files": [
+    "c_briggsae.PRJNA10731.WS280.protein_coding.longest.prot.fa.pdb",
+    "c_briggsae.PRJNA10731.WS280.protein_coding.longest.prot.fa.phr",
+    "c_briggsae.PRJNA10731.WS280.protein_coding.longest.prot.fa.pin",
+    "c_briggsae.PRJNA10731.WS280.protein_coding.longest.prot.fa.pog",
+    "c_briggsae.PRJNA10731.WS280.protein_coding.longest.prot.fa.pos",
+    "c_briggsae.PRJNA10731.WS280.protein_coding.longest.prot.fa.pot",
+    "c_briggsae.PRJNA10731.WS280.protein_coding.longest.prot.fa.psq",
+    "c_briggsae.PRJNA10731.WS280.protein_coding.longest.prot.fa.ptf",
+    "c_briggsae.PRJNA10731.WS280.protein_coding.longest.prot.fa.pto"
+  ]
+}

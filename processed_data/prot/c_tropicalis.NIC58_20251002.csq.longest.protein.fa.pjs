@@ -1,0 +1,24 @@
+{
+  "version": "1.2",
+  "dbname": "c_tropicalis.NIC58_20251002.csq.longest.protein.fa",
+  "dbtype": "Protein",
+  "db-version": 5,
+  "description": "c_tropicalis.NIC58_20251002.csq.longest.protein.fa",
+  "number-of-letters": 8806424,
+  "number-of-sequences": 20149,
+  "last-updated": "2026-07-22T14:27:00",
+  "number-of-volumes": 1,
+  "bytes-total": 12949704,
+  "bytes-to-cache": 8987942,
+  "files": [
+    "c_tropicalis.NIC58_20251002.csq.longest.protein.fa.pdb",
+    "c_tropicalis.NIC58_20251002.csq.longest.protein.fa.phr",
+    "c_tropicalis.NIC58_20251002.csq.longest.protein.fa.pin",
+    "c_tropicalis.NIC58_20251002.csq.longest.protein.fa.pog",
+    "c_tropicalis.NIC58_20251002.csq.longest.protein.fa.pos",
+    "c_tropicalis.NIC58_20251002.csq.longest.protein.fa.pot",
+    "c_tropicalis.NIC58_20251002.csq.longest.protein.fa.psq",
+    "c_tropicalis.NIC58_20251002.csq.longest.protein.fa.ptf",
+    "c_tropicalis.NIC58_20251002.csq.longest.protein.fa.pto"
+  ]
+}

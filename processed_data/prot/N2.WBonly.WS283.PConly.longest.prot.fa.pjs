@@ -1,0 +1,24 @@
+{
+  "version": "1.2",
+  "dbname": "N2.WBonly.WS283.PConly.longest.prot.fa",
+  "dbtype": "Protein",
+  "db-version": 5,
+  "description": "../prot/N2.WBonly.WS283.PConly.longest.prot.fa",
+  "number-of-letters": 8169682,
+  "number-of-sequences": 19984,
+  "last-updated": "2026-07-16T15:58:00",
+  "number-of-volumes": 1,
+  "bytes-total": 12040789,
+  "bytes-to-cache": 8349699,
+  "files": [
+    "N2.WBonly.WS283.PConly.longest.prot.fa.pdb",
+    "N2.WBonly.WS283.PConly.longest.prot.fa.phr",
+    "N2.WBonly.WS283.PConly.longest.prot.fa.pin",
+    "N2.WBonly.WS283.PConly.longest.prot.fa.pog",
+    "N2.WBonly.WS283.PConly.longest.prot.fa.pos",
+    "N2.WBonly.WS283.PConly.longest.prot.fa.pot",
+    "N2.WBonly.WS283.PConly.longest.prot.fa.psq",
+    "N2.WBonly.WS283.PConly.longest.prot.fa.ptf",
+    "N2.WBonly.WS283.PConly.longest.prot.fa.pto"
+  ]
+}

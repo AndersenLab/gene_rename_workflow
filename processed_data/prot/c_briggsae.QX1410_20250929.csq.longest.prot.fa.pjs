@@ -1,0 +1,24 @@
+{
+  "version": "1.2",
+  "dbname": "c_briggsae.QX1410_20250929.csq.longest.prot.fa",
+  "dbtype": "Protein",
+  "db-version": 5,
+  "description": "../prot/c_briggsae.QX1410_20250929.csq.longest.prot.fa",
+  "number-of-letters": 8910314,
+  "number-of-sequences": 22206,
+  "last-updated": "2026-07-16T15:58:00",
+  "number-of-volumes": 1,
+  "bytes-total": 13601403,
+  "bytes-to-cache": 9110345,
+  "files": [
+    "c_briggsae.QX1410_20250929.csq.longest.prot.fa.pdb",
+    "c_briggsae.QX1410_20250929.csq.longest.prot.fa.phr",
+    "c_briggsae.QX1410_20250929.csq.longest.prot.fa.pin",
+    "c_briggsae.QX1410_20250929.csq.longest.prot.fa.pog",
+    "c_briggsae.QX1410_20250929.csq.longest.prot.fa.pos",
+    "c_briggsae.QX1410_20250929.csq.longest.prot.fa.pot",
+    "c_briggsae.QX1410_20250929.csq.longest.prot.fa.psq",
+    "c_briggsae.QX1410_20250929.csq.longest.prot.fa.ptf",
+    "c_briggsae.QX1410_20250929.csq.longest.prot.fa.pto"
+  ]
+}
